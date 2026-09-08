@@ -5,3 +5,7 @@ export type { FormulaBlockProps, ClozeInputConfig, ClozeChoiceConfig, LinkedHigh
 // Interaction Legend
 export { InteractionLegend } from "./InteractionLegend";
 export type { InteractionLegendProps } from "./InteractionLegend";
+
+// Figure Shell (chrome for bespoke canvas/SVG figures)
+export { Figure, FigureSlider } from "./Figure";
+export type { FigureProps, FigureSliderProps } from "./Figure";
