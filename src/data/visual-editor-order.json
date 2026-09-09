@@ -5,8 +5,8 @@
     "intro-hook",
     "intro-formula-heading",
     "intro-formula-explanation",
-    "intro-interactive-formula",
     "intro-explore-text",
+    "intro-interactive-formula",
     "intro-explore-instruction",
     "intro-explore-viz",
     "coeff-a-heading",
@@ -109,15 +109,20 @@
     },
     {
       "id": "layout-intro-interactive-formula",
-      "type": "stack",
+      "type": "split",
       "columns": [
         [
-          "intro-interactive-formula",
           "intro-explore-text"
+        ],
+        [
+          "intro-interactive-formula"
         ]
       ],
       "props": {
-        "maxWidth": "xl"
+        "ratio": "1:1",
+        "gap": "lg",
+        "reverse": false,
+        "align": "start"
       }
     },
     {
