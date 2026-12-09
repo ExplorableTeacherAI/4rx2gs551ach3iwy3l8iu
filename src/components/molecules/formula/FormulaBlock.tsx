@@ -2,6 +2,7 @@ import React, { useRef, useEffect, useMemo, useCallback, useState } from 'react'
 import { createPortal } from 'react-dom';
 import katex from 'katex';
 import 'katex/dist/katex.min.css';
+import './FormulaBlock.css';
 import { cn } from '@/lib/utils';
 import { useVariableStore, useSetVar } from '@/stores';
 import { useEditing } from '@/contexts/EditingContext';
@@ -218,17 +219,18 @@ export const FormulaBlock: React.FC<FormulaBlockProps> = ({
     const displayClozeInputs: Record<string, ClozeInputConfig> = pendingEdit?.newProps?.clozeInputs ?? clozeInputs;
     const displayClozeChoices: Record<string, ClozeChoiceConfig> = pendingEdit?.newProps?.clozeChoices ?? clozeChoices;
     const displayLinkedHighlights: Record<string, LinkedHighlightConfig> = pendingEdit?.newProps?.linkedHighlights ?? linkedHighlights;
+    const displayColor = pendingEdit?.newProps?.color ?? color;
 
     const handleEditClick = useCallback((e: React.MouseEvent) => {
         e.stopPropagation();
         e.preventDefault();
         if (!editIdentity) return;
         openFormulaBlockEditor(
-            { latex: displayLatex, colorMap: displayColorMap, variables: displayVariables as any, clozeInputs: displayClozeInputs as any, clozeChoices: displayClozeChoices as any, linkedHighlights: displayLinkedHighlights as any },
+            { latex: displayLatex, colorMap: displayColorMap, variables: displayVariables as any, clozeInputs: displayClozeInputs as any, clozeChoices: displayClozeChoices as any, linkedHighlights: displayLinkedHighlights as any, color: displayColor },
             editIdentity.blockId,
             editIdentity.elementPath
         );
-    }, [displayLatex, displayColorMap, displayVariables, displayClozeInputs, displayClozeChoices, displayLinkedHighlights, openFormulaBlockEditor, editIdentity]);
+    }, [displayLatex, displayColorMap, displayVariables, displayClozeInputs, displayClozeChoices, displayLinkedHighlights, displayColor, openFormulaBlockEditor, editIdentity]);
 
     // ── Variable store ──────────────────────────────────────────────────────
     const allVars = useVariableStore((s) => s.variables);
@@ -333,13 +335,16 @@ export const FormulaBlock: React.FC<FormulaBlockProps> = ({
 
     // ── Merge store colors into colorMap for \clr{} terms ───────────────────
     const effectiveColorMap = useMemo(() => {
+        if (pendingEdit?.newProps?.colorMap !== undefined) {
+            return displayColorMap;
+        }
         const merged = { ...displayColorMap };
         for (const key of Object.keys(merged)) {
             const storeColor = allVarColors[key];
             if (storeColor) merged[key] = storeColor;
         }
         return merged;
-    }, [displayColorMap, allVarColors]);
+    }, [displayColorMap, allVarColors, pendingEdit]);
 
     // ── Format a variable's value for display ───────────────────────────────
     const formatValue = useCallback(
@@ -363,6 +368,13 @@ export const FormulaBlock: React.FC<FormulaBlockProps> = ({
     // ── Build processed LaTeX string ────────────────────────────────────────
     const processedLatex = useMemo(() => {
         let result = displayLatex;
+
+        // 0. Repair doubled backslashes before command names (`\\frac` → `\frac`).
+        // JSX string attributes pass `\\` through literally, and AI-generated
+        // formulas sometimes double-escape — KaTeX then fails and dumps raw red
+        // source. A `\\` before a letter is never a legitimate row break (those
+        // precede whitespace, `&`, or end-of-row), so this is safe to collapse.
+        result = result.replace(/\\\\(?=[A-Za-z])/g, '\\');
 
         // 1. Replace \scrub{varName} with a colored, class-tagged placeholder
         result = result.replace(
@@ -732,11 +744,11 @@ export const FormulaBlock: React.FC<FormulaBlockProps> = ({
         <div
             ref={containerRef}
             className={cn(
-                'formula-block w-full flex justify-center items-center py-4',
+                'formula-block w-full flex items-center py-4',
                 isEditor && isEditing && 'group',
                 className,
             )}
-            style={{ color }}
+            style={{ color: displayColor }}
             contentEditable={false}
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
