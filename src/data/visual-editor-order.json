@@ -1,0 +1,644 @@
+{
+  "version": 3,
+  "blockIds": [
+    "intro-title",
+    "intro-hook",
+    "intro-formula-heading",
+    "intro-formula-explanation",
+    "intro-explore-text",
+    "intro-interactive-formula",
+    "intro-explore-instruction",
+    "intro-explore-viz",
+    "coeff-a-heading",
+    "coeff-a-intro",
+    "coeff-a-direction",
+    "coeff-a-explore-text",
+    "coeff-a-width-explanation",
+    "coeff-a-viz",
+    "coeff-a-question-direction",
+    "coeff-a-question-width",
+    "coeff-a-summary",
+    "coeff-c-heading",
+    "coeff-c-intro",
+    "coeff-c-yintercept",
+    "coeff-c-explore-text",
+    "coeff-c-explore-instruction",
+    "coeff-c-viz",
+    "coeff-c-question",
+    "coeff-c-summary",
+    "coeff-b-heading",
+    "coeff-b-intro",
+    "coeff-b-vertex",
+    "coeff-b-explore-text",
+    "coeff-b-explore-observation",
+    "coeff-b-viz",
+    "coeff-b-question",
+    "coeff-b-summary",
+    "together-heading",
+    "together-summary",
+    "together-formula",
+    "together-controls",
+    "together-computed",
+    "together-instruction",
+    "together-viz",
+    "sketch-heading",
+    "sketch-intro",
+    "sketch-question-direction",
+    "sketch-question-yintercept",
+    "practice-heading",
+    "practice-intro",
+    "example2-equation",
+    "example2-direction",
+    "example2-yintercept",
+    "example3-equation",
+    "example3-width",
+    "example3-yintercept",
+    "example4-equation",
+    "example4-direction",
+    "example4-vertex",
+    "conclusion"
+  ],
+  "rows": [
+    {
+      "id": "layout-intro-title",
+      "type": "stack",
+      "columns": [
+        [
+          "intro-title"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-intro-hook",
+      "type": "stack",
+      "columns": [
+        [
+          "intro-hook"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-intro-formula-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "intro-formula-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-intro-formula-explanation",
+      "type": "stack",
+      "columns": [
+        [
+          "intro-formula-explanation"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-intro-interactive-formula",
+      "type": "split",
+      "columns": [
+        [
+          "intro-explore-text"
+        ],
+        [
+          "intro-interactive-formula"
+        ]
+      ],
+      "props": {
+        "ratio": "1:1",
+        "gap": "lg",
+        "reverse": false,
+        "align": "start"
+      }
+    },
+    {
+      "id": "layout-intro-explore",
+      "type": "split",
+      "columns": [
+        [
+          "intro-explore-instruction"
+        ],
+        [
+          "intro-explore-viz"
+        ]
+      ],
+      "props": {
+        "ratio": "1:1",
+        "gap": "lg",
+        "reverse": false,
+        "align": "start"
+      }
+    },
+    {
+      "id": "layout-coeff-a-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-a-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-a-intro",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-a-intro"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-a-direction",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-a-direction"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-a-explore",
+      "type": "split",
+      "columns": [
+        [
+          "coeff-a-explore-text",
+          "coeff-a-width-explanation"
+        ],
+        [
+          "coeff-a-viz"
+        ]
+      ],
+      "props": {
+        "ratio": "1:1",
+        "gap": "lg",
+        "reverse": false,
+        "align": "start"
+      }
+    },
+    {
+      "id": "layout-coeff-a-question-direction",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-a-question-direction"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-a-question-width",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-a-question-width"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-a-summary",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-a-summary"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-c-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-c-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-c-intro",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-c-intro"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-c-yintercept",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-c-yintercept"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-c-explore",
+      "type": "split",
+      "columns": [
+        [
+          "coeff-c-explore-text",
+          "coeff-c-explore-instruction"
+        ],
+        [
+          "coeff-c-viz"
+        ]
+      ],
+      "props": {
+        "ratio": "1:1",
+        "gap": "lg",
+        "reverse": false,
+        "align": "start"
+      }
+    },
+    {
+      "id": "layout-coeff-c-question",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-c-question"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-c-summary",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-c-summary"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-b-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-b-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-b-intro",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-b-intro"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-b-vertex",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-b-vertex"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-b-explore",
+      "type": "split",
+      "columns": [
+        [
+          "coeff-b-explore-text",
+          "coeff-b-explore-observation"
+        ],
+        [
+          "coeff-b-viz"
+        ]
+      ],
+      "props": {
+        "ratio": "1:1",
+        "gap": "lg",
+        "reverse": false,
+        "align": "start"
+      }
+    },
+    {
+      "id": "layout-coeff-b-question",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-b-question"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-coeff-b-summary",
+      "type": "stack",
+      "columns": [
+        [
+          "coeff-b-summary"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-together-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "together-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-together-summary",
+      "type": "stack",
+      "columns": [
+        [
+          "together-summary"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-together-formula",
+      "type": "stack",
+      "columns": [
+        [
+          "together-formula"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-together-explore",
+      "type": "split",
+      "columns": [
+        [
+          "together-controls",
+          "together-computed",
+          "together-instruction"
+        ],
+        [
+          "together-viz"
+        ]
+      ],
+      "props": {
+        "ratio": "1:1",
+        "gap": "lg",
+        "reverse": false,
+        "align": "start"
+      }
+    },
+    {
+      "id": "layout-sketch-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "sketch-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-sketch-intro",
+      "type": "stack",
+      "columns": [
+        [
+          "sketch-intro"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-sketch-question-direction",
+      "type": "stack",
+      "columns": [
+        [
+          "sketch-question-direction"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-sketch-question-yintercept",
+      "type": "stack",
+      "columns": [
+        [
+          "sketch-question-yintercept"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-practice-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "practice-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-practice-intro",
+      "type": "stack",
+      "columns": [
+        [
+          "practice-intro"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-example2-equation",
+      "type": "stack",
+      "columns": [
+        [
+          "example2-equation"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-example2-direction",
+      "type": "stack",
+      "columns": [
+        [
+          "example2-direction"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-example2-yintercept",
+      "type": "stack",
+      "columns": [
+        [
+          "example2-yintercept"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-example3-equation",
+      "type": "stack",
+      "columns": [
+        [
+          "example3-equation"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-example3-width",
+      "type": "stack",
+      "columns": [
+        [
+          "example3-width"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-example3-yintercept",
+      "type": "stack",
+      "columns": [
+        [
+          "example3-yintercept"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-example4-equation",
+      "type": "stack",
+      "columns": [
+        [
+          "example4-equation"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-example4-direction",
+      "type": "stack",
+      "columns": [
+        [
+          "example4-direction"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-example4-vertex",
+      "type": "stack",
+      "columns": [
+        [
+          "example4-vertex"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-conclusion",
+      "type": "stack",
+      "columns": [
+        [
+          "conclusion"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    }
+  ]
+}
