@@ -282,4 +282,10 @@ export const introductionBlocks: ReactElement[] = [
             <IntroParabolaViz />
         </Block>
     </SplitLayout>,
+
+    <StackLayout key="layout-block-1796800400473" maxWidth="xl">
+        <Block id="block-1796800400473" padding="sm">
+            <EditableParagraph id="para-block-1796800400473" blockId="block-1796800400473">/</EditableParagraph>
+        </Block>
+    </StackLayout>,
 ];

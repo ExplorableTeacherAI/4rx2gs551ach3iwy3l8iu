@@ -10,6 +10,7 @@
     "intro-interactive-formula",
     "intro-explore-instruction",
     "intro-explore-viz",
+    "block-1796800400473",
     "coeff-a-heading",
     "coeff-a-intro",
     "coeff-a-direction",
@@ -143,6 +144,18 @@
         "gap": "lg",
         "reverse": false,
         "align": "start"
+      }
+    },
+    {
+      "id": "layout-block-1796800400473",
+      "type": "stack",
+      "columns": [
+        [
+          "block-1796800400473"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
       }
     },
     {
