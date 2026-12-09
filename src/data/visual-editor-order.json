@@ -4,6 +4,7 @@
     "intro-title",
     "intro-hook",
     "intro-formula-heading",
+    "block-1796800360707",
     "intro-formula-explanation",
     "intro-explore-text",
     "intro-interactive-formula",
@@ -78,6 +79,18 @@
         [
           "intro-hook",
           "intro-formula-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-block-1796800360707",
+      "type": "stack",
+      "columns": [
+        [
+          "block-1796800360707"
         ]
       ],
       "props": {

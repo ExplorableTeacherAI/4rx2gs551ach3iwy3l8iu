@@ -196,6 +196,12 @@ export const introductionBlocks: ReactElement[] = [
         </Block>
     </StackLayout>,
 
+    <StackLayout key="layout-block-1796800360707" maxWidth="xl">
+        <Block id="block-1796800360707" padding="sm">
+            <EditableParagraph id="para-block-1796800360707" blockId="block-1796800360707">/</EditableParagraph>
+        </Block>
+    </StackLayout>,
+
     // The formula introduction
     <StackLayout key="layout-intro-formula-heading" maxWidth="xl">
         <Block id="intro-formula-heading" padding="sm">
