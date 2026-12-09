@@ -72,22 +72,11 @@
       }
     },
     {
-      "id": "layout-intro-hook",
-      "type": "stack",
-      "columns": [
-        [
-          "intro-hook"
-        ]
-      ],
-      "props": {
-        "maxWidth": "xl"
-      }
-    },
-    {
       "id": "layout-intro-formula-heading",
       "type": "stack",
       "columns": [
         [
+          "intro-hook",
           "intro-formula-heading"
         ]
       ],
